@@ -1,0 +1,43 @@
+
+    #image{
+        display: inline-block;
+        height: 300px;
+        width: 100%;
+    }
+  
+
+.secondmain{
+    width: 45%;
+    height: 250px;
+}
+   .container{
+      width: 300px;    
+        display: inline-block;
+        padding:  50px;
+        margin: 10px;
+        color:black;
+    }
+    hr{
+    height: 5px;
+    background-color: yellow;
+}
+   a{
+    
+    display: inline-block;
+    padding: 30px ;
+    text-decoration: none;
+    color: white;
+   }
+   #main{
+    display: center;
+    padding: 10px 60px 10px 60px;
+    /* border: 5px solid red; */
+   }
+   h3{
+    color: black;
+    
+   }
+  #abc{
+    height: 100px;
+    width: 100px;
+  }
